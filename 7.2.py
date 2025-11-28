@@ -5,10 +5,11 @@ def f(n):
         return 1
     a = 0
     b = 1
-    for _ in range(2, n+1):
+    for i in range(2, n+1):
         a , b = b, a+b
     return a
 f(5)
+f(9)
 
 #wynik_5 = f(5)
 #wynik_9 = f(9)
